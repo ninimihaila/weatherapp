@@ -43,15 +43,14 @@ const handleSearch = async (cityName) => {
 .dashboard {
   min-height: 100vh;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
-  padding: 24px;
-  background: #f5f7fb;
+  padding: 48px 24px 24px;
 }
 
 .container {
   width: 100%;
-  max-width: 460px;
+  max-width: 680px;
   text-align: center;
 }
 
