@@ -13,6 +13,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.2",
+    "@playwright/cli": "^0.1.1",
     "vite": "^7.3.1"
   }
 }
